@@ -1,4 +1,4 @@
-using OpenCvSharp;
+﻿using OpenCvSharp;
 
 namespace YMH219_FaceRecognition
 {
@@ -32,8 +32,8 @@ namespace YMH219_FaceRecognition
             return _siniflandirici.DetectMultiScale(
                 dengeli,
                 scaleFactor: 1.1,
-                minNeighbors: 5,
-                minSize: new OpenCvSharp.Size(60, 60));
+                minNeighbors: 8,
+                minSize: new OpenCvSharp.Size(80, 80));
         }
 
         public static Mat GriYap(Mat renkli)
