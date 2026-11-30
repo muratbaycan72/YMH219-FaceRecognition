@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using OpenCvSharp;
 
 namespace YMH219_FaceRecognition
@@ -93,6 +93,7 @@ namespace YMH219_FaceRecognition
                 _kalanOrnek = 0;
                 KisileriYenile();
                 ModeliEgit();
+                YenidenIsle();
             }
 
             ArayuzuGuncelle();
